@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=skyamit&label=Profile%20views&color=0e75b6&style=flat" alt="skyamit" /> </p>
 
-- 📄 Everything About me - <a href="https://skyamit.netlify.com/">Know Me</a>
+- 📄 Everything About me - <a href="https://skyamit.netlify.app/">Know Me</a>
 
 - 👨‍💻 All of my projects are available at - <a href="https://github.com/skyamit?tab=repositories">Project Link</a>
 
