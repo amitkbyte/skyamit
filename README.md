@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Amit Kumar</h1>
 <h3 align="center">A passionate Software developer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=skyamit&label=Profile%20views&color=0e75b6&style=flat" alt="skyamit" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=amitkbyte&label=Profile%20views&color=0e75b6&style=flat" alt="amitkbyte" /> </p>
 
 - 📄 Everything About me - <a href="https://skyamit.netlify.app/">Know Me</a>
 
-- 👨‍💻 All of my projects are available at - <a href="https://github.com/skyamit?tab=repositories">Project Link</a>
+- 👨‍💻 All of my projects are available at - <a href="https://github.com/amitkbyte?tab=repositories">Project Link</a>
 
 - 📫 How to reach me **amit7646014@gmail.com**
 
@@ -32,7 +32,7 @@
  <h3 align="center">&#128200; Competitive Programming</h3>
 <hr>
 <p align="center">
-<img height="273em" src="https://leetcard.jacoblin.cool/amit-codes?theme=light&font=Karma&ext=contest" />
+<img height="273em" src="https://leetcard.jacoblin.cool/amitkbyte?theme=light&font=Karma&ext=contest" />
 </p>
 
 <br>
@@ -41,8 +41,8 @@
 
 <h3 align="center">GitHub Details</h3>
 <hr>
-<p align="center" ><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=skyamit&show_icons=true&locale=en&layout=compact" alt="skyamit" /></p>
+<p align="center" ><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=amitkbyte&show_icons=true&locale=en&layout=compact" alt="amitkbyte" /></p>
 <br>
-<p align="center">&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=skyamit&show_icons=true&locale=en" alt="skyamit" /></p>
+<p align="center">&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=amitkbyte&show_icons=true&locale=en" alt="amitkbyte" /></p>
 <br>
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=skyamit&" alt="skyamit" /></p>
+<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amitkbyte&" alt="amitkbyte" /></p>
